@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "MSC1212Y5PAGT") (type "KiCad") (uri "${KIPRJMOD}/Libraries/Symbols/MSC1212Y5PAGT.kicad_sym") (options "") (descr ""))
+)
